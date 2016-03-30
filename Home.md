@@ -8,7 +8,8 @@ Files worked with on 3/29/16: /home/voegtlylj/MouseData/HiSeq_150630_2X100/FASTQ
 **In order to upload these large files into Galaxy**, we need to upload to a FTP server first (because the files are so large ~3.7gb per file). This is how you upload ftp files: http://screencast.g2.bx.psu.edu/quickie_17_ftp_upload/flow.html  
 Basically, what we did was open up Filezilla (sftp client) and entered the following. (server: main.g2.bx.psu.edu, user: alkhairohr@vcu.edu, password: riveraisdope) and dragged/dropped files into there there appropriate location. If you still confused about the process watch the video provided above.
 
-**General Procedure of Data Manipulation before analysis** (varies slightly, because this is protocol for RNA-seq): http://linus.nci.nih.gov/~brb/GalaxyDoc.pdf  
+**General Procedure of Data Manipulation before analysis** (varies slightly, because this is protocol for RNA-seq):  
+http://linus.nci.nih.gov/~brb/GalaxyDoc.pdf  
 http://seqanswers.com/forums/showthread.php?t=21331  
 The general procedure follows this general outline (may be due to change, the order of steps 3-5 are up to debate). The general procedure of data analysis consists of data quality control (FASTQC), read mapping alignment and assembly, differential analysis:  
 1. get data (both reads, R1 and R2) into galaxy using the ftp client (Filezilla)   
