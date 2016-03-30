@@ -1,2 +1,2 @@
-**Metagenomic Analysis for Dr.Rivera's Lab, Virginia Commonwealth University**  
+**Metagenomic Analysis, Virginia Commonwealth University**  
 **Skyler and Hasan**
