@@ -21,4 +21,10 @@ The general procedure follows this general outline (may be due to change, the or
 7. use assembly tool to assemble sequences   
   
 **FASTQ_groomer**  
-Before we can join the paired ends we must first use FASTQ_Groomer to to convert the files into the right type (fastqsanger). We choose our datafiles we wanted to work with (C1_R1 and C2_R2), and we also choose "Sanger & Illumina 1.8+" as the input FASTQ quality score types.
+Before we can join the paired ends we must first use FASTQ_Groomer to to convert the files into the right type (fastqsanger). We choose our datafiles we wanted to work with (C1_R1 and C2_R2), and we also choose "Sanger & Illumina 1.8+" as the input FASTQ quality score types.  
+
+**4/5/2016**
+Files worked with on 3/29/16:  
+In Galaxy... (enter later)... we ran FASTQC on the two groomer files.....  
+Take screenshots of "per base sequence quality"
+
