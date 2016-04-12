@@ -26,7 +26,7 @@ Before we can join the paired ends we must first use FASTQ_Groomer to to convert
 **4/5/2016**    
 Files worked with on 3/29/16: enter here  
 
-**FASTQC**
+**FASTQC**  
 After converting the files into the correct format (fastqsanger), we ran the two resulting files through FASTQC. FASTQC provides detailed information about the quality of the sequence reads. It graphically displays to the user whether your data has any problems that you should be aware of before proceeding any further.
 
 Take screenshots of "per base sequence quality"
