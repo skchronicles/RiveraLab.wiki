@@ -36,3 +36,7 @@ Screenshots of **R2** FASTQC data:
 take screeshots upload to imgur and post...
 
 
+Metagenomic analysis reference papers:   
+The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
+http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059276/
+
