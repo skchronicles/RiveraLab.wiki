@@ -23,9 +23,10 @@ The general procedure follows this general outline (may be due to change, the or
 **FASTQ_groomer**  
 Before we can join the paired ends we must first use FASTQ_Groomer to to convert the files into the right type (fastqsanger). We choose our datafiles we wanted to work with (C1_R1 and C2_R2), and we also choose "Sanger & Illumina 1.8+" as the input FASTQ quality score types.  
 
-**4/5/2016**  
-Files worked with on 3/29/16:  
-After converting the files into the correct format (fastqsanger), we ran the two resulting files through FASTQC. FASTQC provides detailed information about the quality of the sequence reads. It graphically displays to the user whether your data has any problems that you should be aware of before proceeding any further.
+**4/5/2016**    
+Files worked with on 3/29/16: enter here  
+
+**FASTQC:** After converting the files into the correct format (fastqsanger), we ran the two resulting files through FASTQC. FASTQC provides detailed information about the quality of the sequence reads. It graphically displays to the user whether your data has any problems that you should be aware of before proceeding any further.
 
 Take screenshots of "per base sequence quality"
 
