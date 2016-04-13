@@ -1,4 +1,12 @@
-Welcome to the RiveraLab wiki!
+Welcome to the RiveraLab wiki!   
+  
+**Help References:**  
+Metagenomic analysis reference papers:   
+The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
+http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059276/  
+Here is a commmonly used Pipeline for performing microbiome analysis from raw DNA sequencing data:  
+http://qiime.org/
+
 
 The following will be used for documentation purposes only.  
    
@@ -35,8 +43,4 @@ Screenshots of **R1** FASTQC data:
 Screenshots of **R2** FASTQC data:  
 take screeshots upload to imgur and post...
 
-
-Metagenomic analysis reference papers:   
-The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
-http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059276/
 
