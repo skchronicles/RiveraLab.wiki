@@ -40,7 +40,7 @@ After converting the files into the correct format (fastqsanger), we ran the two
 ![](http://i.imgur.com/4mbClUO.png)    
 ![](http://i.imgur.com/J7HaG7j.png)    
 ![](http://i.imgur.com/2kcd4ou.png)   
-* Screenshots of **R2** FASTQC data:
+* Screenshots of **R2** FASTQC data:     
 ![](http://i.imgur.com/Y1Op0e9.png)    
 ![](http://i.imgur.com/PAHs086.png)   
 ![](http://i.imgur.com/onr3mvd.png)     
