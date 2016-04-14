@@ -36,11 +36,11 @@ Files worked with on 3/29/16: enter here
 
 **FASTQC**  
 After converting the files into the correct format (fastqsanger), we ran the two resulting files through FASTQC. FASTQC provides detailed information about the quality of the sequence reads. It graphically displays to the user whether your data has any problems that you should be aware of before proceeding any further.   
-Screenshots of **R1** FASTQC data:    
+* Screenshots of **R1** FASTQC data:    
 ![](http://i.imgur.com/4mbClUO.png)    
 ![](http://i.imgur.com/J7HaG7j.png)    
 ![](http://i.imgur.com/2kcd4ou.png)   
-Screenshots of **R2** FASTQC data:  
-take screeshots upload to imgur and post...
+* Screenshots of **R2** FASTQC data:  
+
 
 
