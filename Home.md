@@ -5,7 +5,8 @@ Metagenomic analysis reference papers:
 The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059276/  
 Here is a commmonly used Pipeline for performing microbiome analysis from raw DNA sequencing data:  
-http://qiime.org/
+http://qiime.org/   
+https://www.broadinstitute.org/gatk/guide/best-practices.php
 
 
 The following will be used for documentation purposes only.  
