@@ -48,5 +48,6 @@ After converting the files into the correct format (fastqsanger), we ran the two
 ![](http://i.imgur.com/onr3mvd.png)     
 ![](http://i.imgur.com/Zqo1MwV.png)    
 
+DELETE PREVIOUS FASTAQC STUFF (Now using TRIMMOMATIC):
 
 
