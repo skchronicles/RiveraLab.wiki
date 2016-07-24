@@ -1,6 +1,6 @@
 Welcome to the RiveraLab wiki!   
 
-Installing galaxy locally:     
+Installing galaxy locally and download extra TOOLS (check the box on the right):     
 https://wiki.galaxyproject.org/Admin/GetGalaxy      
 We first downloaded a virtual environment using the following instructions on stackoverflow:   
 http://stackoverflow.com/questions/14667005/understanding-virtual-environment-for-python    
