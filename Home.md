@@ -7,12 +7,11 @@ http://stackoverflow.com/questions/14667005/understanding-virtual-environment-fo
 Here is a list of public servers that have pipelines for de novo assembly and taxonomic/binning procedures.    
 https://wiki.galaxyproject.org/PublicGalaxyServers     
 Keep in mind BioMas and orione servers    
-***Everytime we work we need to activate the virtual environment and then run galaxy:    
-    $ virtualenv NAMEofVirtEnv    
-    $ figure out how to run galaxy and NOT redownloading everything using sh run.sh.....we will see 
+***Everytime we work we need to run galaxy:    
+    $ virtualenv NAMEofVirtEnv (we only needed to do this the first time to download galaxy locally in our directory)    
+    $ sh run.sh (while being in galaxy directory)
+In order to download tools into the local galaxy server we needed to make register new admins, so what we did was go into the config directory in galaxy package and from there edited the galaxy.ini file (nano editor). Specifically we changed the "admin_user = alkhairohr@vcu.edu,kuhnsa2@mymail.vcu.edu" Now as registered administrators we can download tools and run shit.    
 
-
-  
 **Help References:**  
 Metagenomic analysis reference papers:   
 The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
