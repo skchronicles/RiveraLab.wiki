@@ -1,4 +1,14 @@
 Welcome to the RiveraLab wiki!   
+
+Installing galaxy locally:     
+https://wiki.galaxyproject.org/Admin/GetGalaxy     
+We first downloaded a virtual environment using the following instructions on stackoverflow:   
+http://stackoverflow.com/questions/14667005/understanding-virtual-environment-for-python    
+Here is a list of public servers that have pipelines for de novo assembly and taxonomic/binning procedures.    
+https://wiki.galaxyproject.org/PublicGalaxyServers     
+Keep in mind BioMas and orione servers    
+
+
   
 **Help References:**  
 Metagenomic analysis reference papers:   
