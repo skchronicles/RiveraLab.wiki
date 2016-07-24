@@ -1,12 +1,15 @@
 Welcome to the RiveraLab wiki!   
 
 Installing galaxy locally:     
-https://wiki.galaxyproject.org/Admin/GetGalaxy     
+https://wiki.galaxyproject.org/Admin/GetGalaxy      
 We first downloaded a virtual environment using the following instructions on stackoverflow:   
 http://stackoverflow.com/questions/14667005/understanding-virtual-environment-for-python    
 Here is a list of public servers that have pipelines for de novo assembly and taxonomic/binning procedures.    
 https://wiki.galaxyproject.org/PublicGalaxyServers     
 Keep in mind BioMas and orione servers    
+***Everytime we work we need to activate the virtual environment and then run galaxy:    
+    $ virtualenv NAMEofVirtEnv    
+    $ figure out how to run galaxy and NOT redownloading everything using sh run.sh.....we will see 
 
 
   
