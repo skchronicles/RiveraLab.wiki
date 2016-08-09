@@ -5,7 +5,9 @@ https://wiki.galaxyproject.org/Learn/AdvancedWorkflow#Learn_from_an_example
 
 
 Installing galaxy locally and download extra TOOLS (check the box on the right):     
-https://wiki.galaxyproject.org/Admin/GetGalaxy      
+https://wiki.galaxyproject.org/Admin/GetGalaxy  
+https://toolshed.g2.bx.psu.edu/     <----Tools  
+    
 We first downloaded a virtual environment using the following instructions on stackoverflow:   
 http://stackoverflow.com/questions/14667005/understanding-virtual-environment-for-python    
 Here is a list of public servers that have pipelines for de novo assembly and taxonomic/binning procedures.    
