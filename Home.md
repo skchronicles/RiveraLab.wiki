@@ -15,7 +15,9 @@ https://wiki.galaxyproject.org/PublicGalaxyServers
 Keep in mind BioMas and orione servers    
 ***Everytime we work we need to run galaxy:    
     $ virtualenv NAMEofVirtEnv (we only needed to do this the first time to download galaxy locally in our directory)    
-    $ sh run.sh (while being in galaxy directory)
+    $ sh run.sh (while being in galaxy directory)  
+    *Now open up chrome and enter-> http://localhost:8080  
+    *This will open our local instance of galaxy.  
 In order to download tools into the local galaxy server we needed to make register new admins, so what we did was go into the config directory in galaxy package and from there edited the galaxy.ini file (nano editor). Specifically we changed the "admin_user = alkhairohr@vcu.edu,kuhnsa2@mymail.vcu.edu" Now as registered administrators we can download tools and run shit.    
 
 **Help References:**  
