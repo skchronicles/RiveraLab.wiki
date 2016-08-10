@@ -22,7 +22,9 @@ In order to download tools into the local galaxy server we needed to make regist
 
 **Help References:**  
 **Metaphylan Taxonomic PowerPoint:**
-http://evomicsorg.wpengine.netdna-cdn.com/wp-content/uploads/2015/07/cfar_lab_09182015.pdf  
+http://evomicsorg.wpengine.netdna-cdn.com/wp-content/uploads/2015/07/cfar_lab_09182015.pdf    
+**This is the metaphlan tool in the galaxy repository**     
+https://toolshed.g2.bx.psu.edu/     
 
 Metagenomic analysis reference papers:   
 The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
