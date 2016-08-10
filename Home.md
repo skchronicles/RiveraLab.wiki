@@ -21,6 +21,9 @@ Keep in mind BioMas and orione servers
 In order to download tools into the local galaxy server we needed to make register new admins, so what we did was go into the config directory in galaxy package and from there edited the galaxy.ini file (nano editor). Specifically we changed the "admin_user = alkhairohr@vcu.edu,kuhnsa2@mymail.vcu.edu" Now as registered administrators we can download tools and run shit.    
 
 **Help References:**  
+**Metaphylan Taxonomic PowerPoint:**
+http://evomicsorg.wpengine.netdna-cdn.com/wp-content/uploads/2015/07/cfar_lab_09182015.pdf  
+
 Metagenomic analysis reference papers:   
 The link below is a review for various approaches to metagenomic analyses, shutgun sequencing (our shit) is one of them.   
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059276/  
