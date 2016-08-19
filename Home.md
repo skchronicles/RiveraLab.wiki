@@ -1,8 +1,10 @@
 Welcome to the RiveraLab wiki!   
 
 **Metaphlan2 Command-line Arguements:**  
-python metaphlan2.py ~/Rivera_2016/Mouse_Data/Control_Data/Sample_C1/C1_GTGAAA_L002_R1_001.fastq,~/Rivera_2016/Mouse_Data/Control_Data/Sample_C1/C1_GTGAAA_L002_R2_001.fastq --bowtie2out ./profiled_samples/C1_metagenome_bowtie2_out.txt --nproc 36 --input_type fastq --mpa_pkl ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200.pkl --bowtie2db ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200 > ./profiled_samples/profiled_C1_metagenome.txt  
-  
+**$** python metaphlan2.py ~/Rivera_2016/Mouse_Data/Control_Data/Sample_C1/C1_GTGAAA_L002_R1_001.fastq,~/Rivera_2016/Mouse_Data/Control_Data/Sample_C1/C1_GTGAAA_L002_R2_001.fastq --bowtie2out ./profiled_samples/C1_metagenome_bowtie2_out.txt --nproc 36 --input_type fastq --mpa_pkl ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200.pkl --bowtie2db ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200 > ./profiled_samples/profiled_C1_metagenome.txt    
+
+**$** python metaphlan2.py C1_GTGAAA_L002_R1_001.fastq --bowtie2out ./profiled_samples/C1_R1_metagenome_bowtie2_out.txt --nproc 36 --input_type fastq --mpa_pkl ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200.pkl --bowtie2db ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200 > ./profiled_samples/profiled_C1_R1_metagenome.txt  
+
 
 How to create a workflow in galaxy:     
 https://wiki.galaxyproject.org/Learn/AdvancedWorkflow#Learn_from_an_example     
