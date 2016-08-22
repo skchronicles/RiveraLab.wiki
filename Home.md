@@ -2,7 +2,9 @@ Welcome to the RiveraLab wiki!
 
 **Metaphlan2 Command-line Arguements:**  
 
-**$** python metaphlan2.py ./Non_QC_Mouse_Data/Control_Data/C2_CTTGTA_L002_R2_001.fastq --bowtie2out ./profiled_samples/Non_QC_profiled_samples/C2_R2_metagenome_bowtie2_out.txt --nproc 40 --input_type fastq --mpa_pkl ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200.pkl --bowtie2db ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200 > ./profiled_samples/Non_QC_profiled_samples/profiled_C2_R2_metagenome.txt  
+**Control Data Example Command$** python metaphlan2.py ./Non_QC_Mouse_Data/Control_Data/C2_CTTGTA_L002_R2_001.fastq --bowtie2out ./profiled_samples/Non_QC_profiled_samples/C2_R2_metagenome_bowtie2_out.txt --nproc 40 --input_type fastq --mpa_pkl ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200.pkl --bowtie2db ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200 > ./profiled_samples/Non_QC_profiled_samples/profiled_C2_R2_metagenome.txt  
+
+**Exp Data Example Comannd$** python metaphlan2.py ./Non_QC_Mouse_Data/Exp_Data/M1_ACAGTG_L002_R1_001.fastq --bowtie2out ./profiled_samples/Non_QC_profiled_samples/M1_R1_metagenome_bowtie2_out.txt --nproc 40 --input_type fastq --mpa_pkl ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200.pkl --bowtie2db ~/Rivera_2016/biobakery/metaphlan2/db_v20/mpa_v20_m200 > ./profiled_samples/Non_QC_profiled_samples/profiled_M1_R1_metagenome.txt  
 
 
 How to create a workflow in galaxy:     
