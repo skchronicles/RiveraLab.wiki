@@ -1,4 +1,7 @@
-Welcome to the RiveraLab wiki!   
+# Welcome to the RiveraLab wiki!   
+
+Mouse Reference Genome Using for filtering:  
+http://www.ncbi.nlm.nih.gov/genome/52?genome_assembly_id=279711# 
 
 **Metaphlan2 Command-line Arguements:**  
 
